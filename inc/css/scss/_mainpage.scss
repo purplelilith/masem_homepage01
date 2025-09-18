@@ -1,0 +1,54 @@
+@use "./mixin" as mixin;
+
+
+
+/* 스윕용 스타일: 각 글자를 span으로 감싸서 개별 전환 */
+
+.main_visual {
+  height: 100vh;
+  position: relative;
+  .main_sky {
+    position: absolute;
+    left: 0; top: 0; width: 100%; height: 100%;
+    overflow: hidden;
+    img {
+      position: absolute;opacity: 0.8;
+      &.bg {@include mixin.img-set;}
+      &.cloud_right, &.cloud_left {
+        width: 35%; 
+        opacity: 0;
+      }
+      &.cloud_left {    
+        left: -150px;
+        top: 10%;
+      }
+      &.cloud_right {
+        right: -80px;
+        top: 30%;
+      }
+    }
+    .title {
+      text-align: center;
+      position: absolute;
+      left: 0; 
+      right: 0;    
+      margin: 0 auto; 
+      color: var(--brown01);
+    }
+    .main_video {
+      position: absolute;
+      bottom: -30px;    
+      left: 0; 
+      right: 0;            
+      width: 70%;
+      margin-left: auto;
+      margin-right: auto;
+      will-change: transform;
+      video {
+        width: 100%;
+      }
+    }
+  }
+}
+
+

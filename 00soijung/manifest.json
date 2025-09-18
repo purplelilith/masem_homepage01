@@ -1,0 +1,16 @@
+{
+  "name": "소이정 - 디지털&디자인 에이젼시",
+  "short_name": "소이정",
+  "description": "홈페이지제작,홈페이지개발,반응형제작,웹개발,웹사이트개발,모바일앱,시스템개발,브랜딩,편집디자인,마케팅 서비스 제공 종합에이전시",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/favicon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}

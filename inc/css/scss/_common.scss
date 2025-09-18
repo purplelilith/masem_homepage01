@@ -1,0 +1,133 @@
+@use "./mixin" as mixin;
+
+:root {
+    --blue01 : #2b56fd;
+    --blue02 : #57dfff;
+    --blue03 : #D7F7FF;
+    --brown01 : #3a2b21;
+    --brown02 : #d1bfa7;
+    --brown03 : #EFE6D7;
+    --black01 : #222;
+    --gray01: #F6F6F6;
+
+    /*그리드*/
+    --grid_pd1: 2.1875vw;
+    --grid_pd2: 6.25vw;
+    --grid_pd3 : 9.375vw;
+    --grid_pd4 : 21.875vw;
+
+    body {
+        font-size: 1.3vw;
+        font-weight: 400;
+        @include mixin.mobile {
+            font-size: 16px;
+        }
+    }    
+    /* 폰트 사이즈 */
+    .title01 {
+        font-size: 9vw;
+        @include mixin.mobile {
+            font-size: 16vw;
+        }
+    }
+    .title02 {font-size: 4vw;}
+    .title03 {
+        font-size: 3.2vw;
+        @include mixin.mobile {
+            font-size: 9vw;
+        }
+    }
+    .title04 {
+        font-size: 2.2vw;
+        @include mixin.mobile {
+            font-size: 6vw;
+        }
+    }
+    .title05 {
+        font-size: 1.8vw;
+        @include mixin.mobile {
+            font-size: 5vw;
+        }
+    }
+    .title06 {
+        font-size: 1.5vw;
+        @include mixin.tablet {
+            font-size: 2.2vw;
+        }
+        @include mixin.mobile {
+            font-size: 4.5vw;
+        }
+    }
+    .desc01 {
+        font-size: 1vw;
+        @include mixin.tablet {
+            font-size: 1.6vw;
+        }
+        @include mixin.mobile {
+            font-size: 12px;
+        }
+    }
+
+    .font-500 {font-weight: 500;}
+    .font-600 {font-weight: 600;}
+    .font-700 {font-weight: 700;}
+    .font-800 {font-weight: 800;}
+    .font-900 {font-weight: 900;}
+ 
+    section {height: 100vh;}
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container_wrap {
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.font-neo {
+    font-family: 'NeoDunggeunGothicPro', sans-serif;
+}
+
+// .bubble {
+//     background-color: rgba(255, 255, 255, 0.85); 
+//     width: fit-content;
+//     padding: 4px 24px;
+//     border-radius: 48px ;
+//     box-shadow:
+//         inset 0 6px 12px rgba(255,255,255,0.85),  /* 위쪽 하이라이트 */
+//         inset 0 -10px 16px rgba(0,0,0,0.12),      /* 아래쪽 음영 */
+//         0 8px 18px rgba(0,0,0,0.10),              /* 외곽 그림자 메인 */
+//         0 2px 4px rgba(0,0,0,0.06);               /* 외곽 보조 */
+//     background-image: linear-gradient(
+//         180deg,
+//         rgba(255,255,255,1) 0%,
+//         rgba(255,255,255,1) 60%,
+//         rgba(0,0,0,0.03) 100%
+//     );
+//     background-clip: padding-box;  /* 그림자/배경 가장자리 깔끔하게 */
+// }
+
+
+.last_sec {
+    padding-bottom: 200px;
+}
+
+.mo_only {
+    display: none;
+    @include mixin.mobile {
+        display: block;
+    }
+}
+.pc_only {
+    display: block;
+    @include mixin.mobile {
+        display: none;
+    }
+}
+

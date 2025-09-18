@@ -1,0 +1,531 @@
+/*=====반응형=====*/
+
+@media (max-aspect-ratio: 1/1) {
+
+    #renewal_page .sub_main_tit .tit { position: absolute; }
+
+}
+
+@media screen and (max-width: 1441px) {
+
+    #renewal_page .member_intro .member_wrap{grid-template-columns: repeat(4, minmax(0, 1fr));}
+    #renewal_page .member_intro .member_wrap .member_box .desc{font-size: 0.9vw;}
+
+}
+
+
+@media screen and (max-width: 1025px) {
+
+    #renewal_page .member_intro .member_wrap{grid-template-columns: repeat(3, minmax(0, 1fr));}
+    #renewal_page .member_intro .member_wrap .member_box .desc{font-size: 1.25vw;}
+
+    #renewal_page .sol_ico_cont .ico_wrap{grid-template-columns: repeat(4, minmax(0, 1fr));}
+
+    #renewal_page .inquiry_sect .form_cont .chk_cont{grid-template-columns: repeat(3, minmax(0, 1fr));}
+
+}
+
+/* ~ 768*/
+@media screen and (max-width: 768px) {
+
+
+    #renewal_page .sub_main_tit { display: flex; align-items: center; justify-content: center; height: 40vh; }
+    #renewal_page .sub_main_tit .tit { position: relative; left: unset; top: unset; transform: unset; margin-bottom: var(--hd_h); font-size: 10vw; }
+
+    #renewal_page .tab_top { justify-content: flex-start; width: calc(100% + 15px); padding: 0 20px; overflow: auto; box-sizing: border-box; }
+    #renewal_page .tab_top::-webkit-scrollbar { display: none; }
+    #renewal_page .tab_top .tab { height: 35px; line-height: 35px; padding: 0 1.3em; }
+    #renewal_page .tab_top .tab + .tab,
+    #renewal_page .tab_top > div + div { margin-left: 0.5em; }
+
+    #renewal_page .sub_btn .btn { height: 38px; }
+    #renewal_page .sub_btn .btn { font-size: 14px; }
+
+    #renewal_page .sub_main_tit { height: 20vh; margin-top: 8vh; }
+    #renewal_page .sub_cont_tit .tit { margin-top: 0; }
+    #renewal_page .sub_cont_tit .txt { margin-top: 30px; }
+    #renewal_page .sub_cont_tit .txt br { display: none; }
+    #renewal_page .sub_cont_tit .tit span { display: block; }
+
+    #renewal_page .about_txt_sect .txt_wrap { padding-bottom: 1.8em; }
+    #renewal_page .about_txt_sect .txt_wrap .txt { margin: 0; }
+    #renewal_page .about_txt_sect .txt_wrap .txt span { transition: transform 0.8s calc(var(--mo-txt-idx) * 0.1s + 0.2s), opacity 0.8s calc(var(--mo-txt-idx) * 0.1s + 0.2s); }
+    #renewal_page .about_txt_sect.active .txt_wrap .txt span { opacity: 1; transform: unset; }
+    #renewal_page .about_txt_sect .txt_wrap .txt.space { margin-top: 1.5em; }
+    #renewal_page .about_txt_sect .txt_wrap .txt br.mo_only { display: block; }
+
+    #renewal_page .about_txt_sect .sub_tit span { transition: opacity 0.8s, transform 0.8s; transition-delay: 1.2s; }
+    #renewal_page .about_txt_sect .sub_tit.active span { opacity: 1; transform: unset; }
+
+
+
+    #renewal_page .about_word { position: relative; height: auto; padding-top: 0; margin: 100px 0; z-index: 0; }
+    #renewal_page .about_word .cont { width: 80%; margin: 0 auto; }
+    #renewal_page .about_word .cont .word { gap: 8vw; }
+    #renewal_page .about_word .txt_box { gap: 8vw; }
+    #renewal_page .about_word .txt_box p { font-size: 20px; }
+    #renewal_page .about_word .txt_box.mean p { font-size: 12px; }
+
+
+
+
+    #renewal_page .about_what { margin-top: 0; padding: 80px var(--grid_pd3); overflow: hidden; }
+    #renewal_page .about_what .cont { margin-top: 50px; justify-content: flex-start }
+    #renewal_page .about_what .cont .txt_wrap { position: relative; width: 100%; z-index: 5; }
+    #renewal_page .about_what .cont .txt_wrap .chat_wrap { margin-left: 0; }
+    #renewal_page .about_what .cont .txt_wrap .chat_wrap .chat_box + .chat_box { margin-top: 10px; }
+    #renewal_page .about_what .cont .txt_wrap .chat_wrap .chat_box .char { height: 40px; }
+    #renewal_page .about_what .cont .txt_wrap .chat_wrap .chat_box .chat { font-size: 14px; border-radius: 1rem; }
+
+    #renewal_page .about_what .cont .txt_wrap .txt_box { width: 70%; margin-top: 60px; }
+    #renewal_page .about_what .cont .txt_wrap .txt_box .txt { font-size: 13px; white-space: normal; }
+    #renewal_page .about_what .cont .txt_wrap .txt_box .txt span { display: inline; }
+
+    #renewal_page .about_what .cont .img_wrap { position: absolute; right: -10%; top: unset; bottom: 0; width: 59%; transform: translateY(-35%); }
+
+    #renewal_page .about_symbol { overflow: hidden; }
+    #renewal_page .about_symbol .cont .img { padding-top: 60%; }
+    #renewal_page .about_symbol .cont .img video { left: 50%; transform: translateX(-50%); width: 180%; }
+    #renewal_page .about_symbol .cont .bg_txt { font-size: 16px; white-space: nowrap; }
+    #renewal_page .about_symbol .cont .gradient_bg { height: 100%; background-image: radial-gradient(ellipse farthest-corner at 50% 50%, rgba(21, 21, 21, 0), rgba(21, 21, 21, 0.6) 18%, rgba(21, 21, 21, 1) 55%); }
+
+    #renewal_page .about_logo { padding: 80px var(--grid_pd4); overflow: hidden; }
+    #renewal_page .about_logo .wrap { grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 10px 0; margin-top: 60px; }
+    #renewal_page .about_logo .wrap .tit { font-size: 24px; }
+    #renewal_page .about_logo .wrap .cont .cont_desc { font-size: 13px; }
+    #renewal_page .about_logo .wrap .cont .cont_desc br { display: none; }
+    #renewal_page .about_logo .wrap .cont .logo_box { margin-top: 30px; }
+    #renewal_page .about_logo .wrap .cont .logo_box + .logo_box { margin-top: 30px; }
+    #renewal_page .about_logo .wrap .cont .logo_box:nth-of-type(3) { margin-top: 15px; }
+    #renewal_page .about_logo .wrap .cont .logo_box .txt,
+    #renewal_page .about_logo .wrap .cont .color_box .txt { margin-bottom: 10px; }
+    #renewal_page .about_logo .wrap .cont .logo_box:nth-of-type(1) .img_wrap .img { width: 75%; margin-left: -5%; margin-top: -3%; }
+    #renewal_page .about_logo .wrap .cont .logo_box .img_wrap .img { width: 65%; }
+    #renewal_page .about_logo .wrap .cont .logo_box:nth-of-type(2) .img_wrap:nth-of-type(2) .img { width: 85%; }
+    #renewal_page .about_logo .wrap .cont .color_box { margin-top: 30px; }
+    #renewal_page .about_logo .wrap .cont .color_box .txt { font-size: max(1.5vw, 12px); }
+    #renewal_page .about_logo .wrap .cont .color_box .box_wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    #renewal_page .about_logo .wrap .cont .color_box .box_wrap .box:first-of-type { grid-column: 1 / 3; padding-top: 50%; }
+    #renewal_page .about_logo .wrap .cont .color_box .box_wrap .box .color_code { left: 15px; top: 15px; width: 100%; }
+    #renewal_page .about_logo .wrap .cont .color_box .box_wrap .box .color_tit { font-size: 14px; }
+    #renewal_page .about_logo .wrap .cont .color_box .box_wrap .box .code_box .line { font-size: 10px; grid-template-columns: 50px minmax(0, 1fr); }
+
+    #renewal_page.about .about_client { padding: 80px 0; margin-bottom: 0; }
+    #renewal_page .about_client .move_box_wrap { margin-top: 50px; }
+    #renewal_page .about_client .move_box_container .service_box_wrap { height: auto; padding: 20px 0; }
+
+    #renewal_page.fix_btm .btm_sticky { height: auto; margin-top: 0; }
+    #renewal_page .link_btm_banner { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-top: 80px; }
+    #renewal_page .link_btm_banner .link_btm { grid-template-columns: 35% minmax(0, 1fr); padding: 60px 10px 10px; }
+    #renewal_page .link_btm_banner .link_btm .txt_wrap { position: relative; grid-column: 1 / 3; background-color: var(--org); z-index: 10; }
+    #renewal_page .link_btm_banner .link_btm.type2 .txt_wrap { background-color: #7144EE; }
+    #renewal_page .link_btm_banner .link_btm .txt_wrap .tit { font-size: 16px; }
+    #renewal_page .link_btm_banner .link_btm .txt_wrap .txt { margin-top: 10px; font-size: 11px; }
+    #renewal_page .link_btm_banner .link_btm .img { overflow: hidden; left: 10%; top: 0; transform: translateY(-50%); width: 80%; height: 70%;}
+    #renewal_page .link_btm_banner .link_btm:not(.type2, .type3) .img { top: 5%; width: 75%; height: 65%; }
+    #renewal_page .link_btm_banner .link_btm.type2 .img { top: 5%; }
+    #renewal_page .link_btm_banner .link_btm.type3 .img { top: 5%; height: 60%; }
+    #renewal_page .link_btm_banner .link_btm .img img{ position: absolute; top: 0; left: 0; height: 120%; clip-path: polygon(0 0, 100% 0, 100% 85%, 0 85%); }
+    #renewal_page .link_btm_banner .link_btm.type2 .img img{ height: 140%; clip-path: polygon(0 0, 100% 0, 100% 70%, 0 70%); }
+    #renewal_page .link_btm_banner .link_btm.type3 .img img{ height: 100%; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+    #renewal_page .link_btm_banner .link_btm .arr { width: 25px; height: 25px; }
+
+    #renewal_page.fix_btm .btm_sticky { position: relative; height: auto; z-index: 0; }
+
+
+    #renewal_page .news_wrap { flex-direction: column; align-items: flex-start; overflow: hidden; }
+    #renewal_page .news_wrap .tit { width: 100%; margin-right: 0; font-size: 22px; }
+
+    #renewal_page .news_wrap #subscriberFrm { width: 75%; margin-top: 20px; }
+    #renewal_page .news_wrap .news_btn { width: 100%; padding: 0.75em 1em; border-radius: 10px; font-size: 16px; overflow: hidden; }
+    #renewal_page .news_wrap .news_btn:before { font-size: 16px; border-radius: 0.8rem 0 0 0.8rem; }
+    #renewal_page .news_wrap .news_btn input { font-size: 14px; }
+    #renewal_page .news_wrap .news_btn .ico { width: 18%; height: 90%; border-radius: 0.8rem; }
+    #renewal_page .news_wrap .news_robot { right: -14%; top: 39%; width: 55%; }
+
+    #renewal_page .machine_btm { padding-top: 85%; overflow: hidden; }
+    #renewal_page .machine_btm .star { width: 130%; }
+    #renewal_page .machine_btm .machine { width: 120%; bottom: 1.7%; }
+    #renewal_page .machine_btm .ground { height: 17.3%; }
+
+    #renewal_page .member_container { margin-bottom: 0; overflow: hidden; }
+    #renewal_page .member_video { width: 100%; padding-top: 56%; }
+
+    #renewal_page .member_banner .txt_banner { font-size: 17px; }
+
+    #renewal_page .member_intro .tit { font-size: 35px; }
+
+    #renewal_page .member_card { overflow: hidden; opacity: 0; transform: translateX(20%); width: 100%; transition: opacity 0.5s, transform 0.5s; transition-delay: 0.2s; }
+    #renewal_page .member_card.active { opacity: 1; transform: unset; }
+    #renewal_page .member_card .card_wrap { width: 340vw; }
+    #renewal_page .member_card .card_wrap .card { padding-top: 16%; }
+
+    #renewal_page .member_intro .member_wrap { gap: 60px 20px; }
+    #renewal_page .member_intro .member_wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #renewal_page .member_intro .member_wrap .member_box .char_box .name_box { left: 10px; top: 10px; }
+    #renewal_page .member_intro .member_wrap .member_box .char_box .name_box .name { font-size: 16px; }
+    #renewal_page .member_intro .member_wrap .member_box .char_box .name_box .position { margin-top: 0; font-size: 11px; }
+    #renewal_page .member_intro .member_wrap .member_box .desc { font-size: clamp(1.714rem, .2453vw + 1.5878rem, 1.857rem); }
+    #renewal_page .member_intro .member_wrap .member_box .desc br { display: none; }
+
+    .sub #renewal_page .member_txt .txt_box .txt br.mo_only { display: block; }
+    .sub #renewal_page .member_txt .txt_box .txt span { transition: transform 0.8s calc(var(--mo-member-txt) * 0.1s + 0.2s); }
+    .sub #renewal_page .member_txt.active .txt_box .txt span { transform: unset; }
+
+    #renewal_page .member_intro .member_wrap .member_box.on .char_box { border-radius: 100%;  transition-delay: -0.2s; }
+
+    #renewal_page .member_intro .member_wrap .member_box.on .char_box .char_hide { border-radius: 100%; }
+    #renewal_page .member_intro .member_wrap .member_box.on .char_box .char.illu { opacity: 0; }
+    #renewal_page .member_intro .member_wrap .member_box.on .char_box .char:not(.illu) { opacity: 1; transform: unset; transition: transform 0.5s, opacity 0.1s; }
+
+
+    #renewal_page .member_intro .member_wrap .member_box.no_on .char_box {border-radius: 0; transition-delay: 0}
+    #renewal_page .member_intro .member_wrap .member_box.no_on .char_box .char_hide {border-radius: 0}
+    #renewal_page .member_intro .member_wrap .member_box.no_on .char_box .char {opacity: 1 !important;}
+    #renewal_page .member_intro .member_wrap .member_box.no_on .char_box .char:not(.illu) { opacity: 0 !important;}
+
+    #renewal_page .member_intro .member_wrap .member_box.angel.on .char_box .char:not(.illu) { transform: translate(-50%, -50%) scale(1); }
+
+
+    /*우리의 철학*/
+    #renewal_page.vision .sub_cont_tit .txt,
+    #renewal_page.vision .vision_txt_cont .bg_tit { margin-top: 20px; }
+
+    #renewal_page .vision_txt_cont { padding: 40px var(--grid_pd4) 80px; }
+    #renewal_page .vision_content .flow_txt { font-size: 35px; }
+
+    #renewal_page .vision_content .cross_txt .box { bottom: clamp(-22rem, 17.1569vw + -30.8235rem, -12rem); font-size: 14px; }
+
+    #renewal_page .vision_content .vision_wrap { padding: 85px var(--grid_pd4) 35px; }
+    #renewal_page .vision_content .vision_wrap .vision_box_wrap { margin: 40px 10px 0; }
+
+    #renewal_page .vision_content .vision_wrap .vision_box + .vision_box { margin-top: 80px; }
+    #renewal_page .vision_content .vision_wrap .vision_box .ico { width: 45%; }
+    #renewal_page .vision_content .vision_wrap .vision_box .txt_box .desc { font-size: 12px; }
+    #renewal_page .vision_content .vision_wrap .vision_box .txt_box .tit { margin-top: 5px; line-height: 1.4; }
+    #renewal_page .vision_content .vision_wrap .vision_box .txt_box .txt { margin-top: 15px; font-size: 12px; }
+    #renewal_page .vision_content .vision_wrap .vision_box .txt_box .txt br { display: none; }
+
+    /*포트폴리오*/
+    #renewal_page .portfolio_top { padding: 42px 0 340px; }
+    #renewal_page .portfolio_top .tit_wrap .desc { font-size: 20px; }
+    #renewal_page .portfolio_top .tit_wrap .tit { margin-top: 25px; font-size: 36px; }
+    #renewal_page .portfolio_top .robot1 { display: none; left: -7%; bottom: 2%; width: 65%; height: 35%; }
+    #renewal_page .portfolio_top .robot2 { left: 50%; bottom: -18%; width: 95%; max-width: 400px; z-index: -1; transform: translateX(-50%); }
+
+    #renewal_page .portfolio_cont .tab_top { margin: 40px 0; }
+
+    #renewal_page .portfolio_cont .bg_tit_wrap .bg_tit { font-size: 35px; }
+    #renewal_page .portfolio_cont .portfolio_li { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+
+    #renewal_page .service_top { padding-top: 70%; }
+    #renewal_page .service_top .tit_box .desc { font-size: 20px; }
+    #renewal_page .service_top .tit_box .tit { font-size: 45px; }
+    #renewal_page .service_top .tit_box .ico_smile { right: -7%; top: 24%; width: 20%; }
+    #renewal_page .service_top .tit_box .ico_screen { left: -7%; top: 35%; width: 19%; }
+    #renewal_page .service_top .tit_box .ico_star { left: -12%; top: 29%; width: 12%; }
+    #renewal_page .service_top .tit_box .ico_auto { bottom: -6%; width: 39%; }
+    #renewal_page .service_top .tit_box .ico_arr { left: 57%; bottom: -13%; width: 8.5%; }
+
+    #renewal_page .creat_service .scene_wrap .scene_float .scene_ico { top: 20%; width: 300px; height: 300px; object-fit: contain; }
+    #renewal_page .creat_service .scene_wrap .scene_float .scene_ico canvas { object-fit: contain !important; }
+
+    #renewal_page .creat_service .do_list { padding: 300px 0 0; margin-bottom: -100px; }
+    #renewal_page .creat_service .do_list ul li { width: 100%; padding-bottom: 200px; padding-top: 200px; }
+    #renewal_page .creat_service .do_list ul li:first-of-type,
+    #renewal_page .creat_service .do_list ul li:last-of-type { padding-top: 0; }
+
+    /*ai*/
+    #renewal_page.ai .portfolio_top .tit_wrap .tit {font-size: 45px}
+    .ai_info_wrap .chk_info_box {margin-top: 20px}
+    .ai_info_wrap .chk_info_box ol + ol {margin-top: 10px}
+    .ai_info_wrap .info_box .desc {margin-top: 5px}
+
+    #renewal_page.ai .portfolio_cont .portfolio_li {grid-template-columns: repeat(2, minmax(0, 1fr));gap: 10px;}
+
+
+    /*보유솔루션*/
+    #renewal_page.solution { overflow: hidden; }
+    #renewal_page.sub.solution .sol_container { padding: 80px 20px; }
+    #renewal_page .sol_tit_wrap { height: calc(60vh - var(--hd_h)); }
+    #renewal_page .sol_tit_wrap .txt_box .desc { font-size: 20px; }
+    #renewal_page .sol_tit_wrap .txt_box .tit { font-size: 36px; }
+    #renewal_page .sol_tit_wrap .txt_box .txt { padding: 0 20px; font-size: 13px; }
+    #renewal_page .sol_tit_wrap .txt_box .txt p,
+    #renewal_page .sol_tit_wrap .txt_box .txt p span { display: inline; }
+
+
+    #renewal_page .sol_container .sol_banner { padding: 20px 15px; border-radius: 20px; }
+    #renewal_page .sol_container .sol_banner .txt_wrap .top_box .img { width: 50px; height: 50px; border-radius: 5px; }
+    #renewal_page .sol_container .sol_banner .txt_wrap .cont { margin-top: 180px; }
+    #renewal_page .sol_container .sol_banner .txt_wrap .cont .tit { font-size: 24px; }
+    #renewal_page .sol_container .sol_banner .txt_wrap .cont .txt { font-size: 13px; }
+    #renewal_page .sol_container .sol_banner .txt_wrap .cont .txt br { display: none; }
+    #renewal_page .sol_container .sol_banner.sol1 > .img,
+    #renewal_page .sol_container .sol_banner.sol2 > .img,
+    #renewal_page .sol_container .sol_banner > .img { top: 40%; left: 50%; right: unset; max-width: 80%; width: 80%; height: 55%; transform: translate(-50%, -50%); }
+
+    #renewal_page .sol_container .sol_banner.sol6 > .img { top: 36%; left: 50%; right: unset; max-width: 80%; width: 80%; height: 55%; transform: translate(-50%, -50%); }
+
+    #renewal_page .sol_container .sol_banner .arr { bottom: unset; top: 10px; }
+
+    #renewal_page .sol_ico_cont { width: calc(100% + 15px); margin-left: auto; }
+    #renewal_page .sol_ico_cont .ico_wrap { display: flex; gap: 0; width: 100%; overflow-x: auto; overflow-y: hidden; }
+    #renewal_page .sol_ico_cont .ico_wrap::-webkit-scrollbar { display: none; }
+    #renewal_page .sol_ico_cont .ico_wrap .ico_box { min-width: 110px; }
+    #renewal_page .sol_ico_cont .ico_wrap .ico_box + .ico_box { margin-left: 20px; }
+    #renewal_page .sol_ico_cont .ico_wrap .ico svg { font-size: 24px; }
+    #renewal_page .sol_ico_cont .txt br { display: none; }
+
+    /*상세*/
+    #renewal_page.sol_depth .sol_ico_cont { width: 100%; margin-top: 50px; }
+    #renewal_page.sol_depth .sol_ico_cont .ico_wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 20px; overflow: hidden; }
+    #renewal_page.sol_depth .sol_ico_cont .ico_wrap .ico_box { min-width: unset; }
+    #renewal_page.sol_depth .sol_ico_cont .ico_wrap .ico_box + .ico_box { margin-left: 0; }
+
+    #renewal_page .sol_container .sol_cont_wrap + .sol_cont_wrap { margin-top: 80px; }
+
+    /*보유솔루션 상세*/
+    #renewal_page .solution_container .core_cont .cont .box { flex-direction: column; }
+    #renewal_page .solution_container .core_cont .cont .box .img_wrap { width: 100%; padding-top: 80%; border-radius: 15px; }
+    #renewal_page .solution_container .core_cont .cont .box .txt_wrap { margin-left: 0; margin-top: 20px; }
+
+
+    #renewal_page .solution_review .item { border-radius: 15px; }
+    #renewal_page .solution_review .item .star_rating { width: 80px; height: 40px; background-size: 80px 40px; }
+    #renewal_page .solution_review .item .star_rating_fill { background-size: 80px 40px; }
+
+    #renewal_page .solution_container .solution_wrap { padding: 100px var(--grid_pd4) 0; }
+
+    #renewal_page .solution_container .solution_cont { padding: 80px 0 80px; }
+
+    #renewal_page .solution_container .core_cont { height: auto; padding-top: 0; }
+    #renewal_page .solution_container .core_cont .cont { padding-top: 0; }
+    #renewal_page .solution_container .core_cont .cont .box { position: relative; opacity: 1; }
+    #renewal_page .solution_container .core_cont .cont .box + .box { margin-top: 80px; }
+    #renewal_page .solution_container .core_cont .cont .box .txt_wrap .tit span,
+    #renewal_page .solution_container .core_cont .cont .box .txt_wrap .txt span { transform: unset; }
+    #renewal_page .solution_container .core_cont .cont .box .txt_wrap .ico_li li .ico { opacity: 1; transform: unset; }
+    #renewal_page .solution_container .core_cont .cont .box .txt_wrap .ico_li li .li_txt { opacity: 1; transform: unset; }
+
+    #renewal_page .solution_container .conven_cont {  }
+    #renewal_page .solution_container .conven_cont .cont { grid-template-columns: repeat(1, minmax(0, 1fr)); transform: translateX(20%); }
+    #renewal_page .solution_container .conven_cont .cont .img_wrap { padding-top: 100%; border-radius: 15px; }
+    #renewal_page .solution_container .conven_cont .cont .txt_wrap .txt_box { padding: 20px 15px; flex-direction: column; border-radius: 15px; }
+    #renewal_page .solution_container .conven_cont .cont .txt_wrap .txt_box .box { margin-top: 15px; }
+    #renewal_page .solution_container .conven_cont .cont .txt_wrap .txt_box .label { font-size: 11px; }
+    #renewal_page .solution_container .conven_cont .cont .txt_wrap .txt_box .box .list li .ico { width: 40px; height: 40px; margin-right: 10px; }
+
+    #renewal_page .solution_container .security_cont { display: flex; align-items: center; justify-content: center; flex-direction: column; }
+    #renewal_page .solution_container .security_cont .cont { width: 100%; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 0 10px; margin-top: 30px; }
+    #renewal_page .solution_container .security_cont .cont .txt_wrap { grid-row: 2; margin-top: 20px; }
+    #renewal_page .solution_container .security_cont .cont .txt_wrap .txt_box .txt { margin-top: 0.5em; }
+    #renewal_page .solution_container .security_cont .cont .txt_wrap .txt_box .txt br { display: none; }
+    #renewal_page .solution_container .security_cont .cont .txt_wrap .txt_box .ico_li { display: grid; align-items: flex-start; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 25px; gap: 0 20px; }
+    #renewal_page .solution_container .security_cont .cont .txt_wrap .txt_box .ico_li li { flex-direction: column; }
+    #renewal_page .solution_container .security_cont .cont .txt_wrap .txt_box .ico_li li + li { margin-top: 0; }
+    #renewal_page .solution_container .security_cont .cont .txt_wrap .txt_box .ico_li li .li_txt { margin-left: 0; margin-top: 10px; text-align: center; }
+    #renewal_page .solution_container .security_cont .cont .img_wrap { width: 50%; padding-top: 50%; margin: 0 auto; }
+    #renewal_page .solution_container .security_cont .cont .img_wrap .paging { width: 120%; }
+    #renewal_page .solution_container .security_cont .cont .img_wrap .paging .page_btn { width: 30px; height: 30px; font-size: 15px; }
+
+
+    /*기업문화*/
+    #renewal_page .culture_container { padding: 100px 0 0; }
+    #renewal_page .culture_container .culture_cont { padding: 0 var(--grid_pd2) 80px; }
+    #renewal_page .culture_container .culture_cont .tit_box .txt { margin-top: 5px; }
+    #renewal_page .vision_banner { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    #renewal_page .vision_banner .txt_wrap {background-color: #fb5900}
+    #renewal_page .vision_banner .txt_wrap .txt_box { font-size: 14px; }
+    #renewal_page .vision_banner .txt_wrap .txt_box .txt { display: inline; }
+    #renewal_page .vision_banner .txt_wrap .txt_box br.mo_only { display: block; }
+    #renewal_page .vision_banner .char_cont { position: relative; grid-row: 2; padding-top: 130%; background-color: var(--org); }
+    #renewal_page .vision_banner .char_cont .char_wrap { position: absolute; left: 50%; bottom: 0%; width: 100%; height: 100%; transform: translateX(-50%); background-color:#fb5900 }
+
+    #renewal_page .culture_container .culture_cont .tit_box .txt  { font-size: 16px; }
+    #renewal_page .culture_container .culture_cont .culture_box { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 80px 10px; margin-top: 50px; }
+    #renewal_page .culture_container .culture_cont .culture_box .box { width: 100%; }
+    #renewal_page .culture_container .culture_cont .culture_box .box + .box { margin-top: 0; }
+    #renewal_page .culture_container .culture_cont .culture_box .box .tit_box .tit { font-size: 20px; }
+    #renewal_page .culture_container .culture_cont .culture_box .box .tit_box .txt_box .txt br { display: none; }
+    #renewal_page .culture_container .culture_cont .culture_box .box .tit_box .txt_box .tag_box { margin-top: 15px; }
+    #renewal_page .culture_container .culture_cont .culture_box .box .tit_box .txt_box .tag_box .tag { display: block; }
+    #renewal_page .culture_container .culture_cont .culture_box .box .tit_box .txt_box .tag_box .tag + .tag { margin-top: 5px; margin-left: 0; }
+
+    #renewal_page .culture_container .culture_img .img { width: 120%; margin-left: -9% }
+
+    /*새소식*/
+    #renewal_page.ai {padding-bottom: 100px}
+    #renewal_page .renewal_board_wrap { padding: 0 var(--grid_pd3) 100px; }
+    #renewal_page .renewal_board_wrap .board_list{margin-top: 30px;}
+    #renewal_page .renewal_board_wrap .board_list .list { padding: 15px 10px; border-width: 1px; }
+    #renewal_page .renewal_board_wrap .board_list .list .cate { font-size: 11px; }
+    #renewal_page .renewal_board_wrap .board_list .list .tit_wrap .date { display: none; align-self: flex-end; font-size: 10px; line-height: calc(16px* 1.6); }
+    #renewal_page .renewal_board_wrap .board_list .list .tit_wrap .tit_box { min-height: 42px; }
+    #renewal_page .renewal_board_wrap .board_list .list .tit_wrap .tit_box .arr { display: none; }
+    #renewal_page .renewal_board_wrap .board_list .list .tit_wrap .tit_box .tit { font-size: 16px; -webkit-line-clamp: 1; }
+    #renewal_page .renewal_board_wrap .board_list .list .tit_wrap .logo_box { font-size: 22px; }
+
+    #renewal_page .renewal_sns_wrap { padding: 80px var(--grid_pd4); }
+    #renewal_page .renewal_sns_wrap .sns_wrap + .sns_wrap { margin-top: 50px; }
+    #renewal_page .renewal_sns_wrap .sns_wrap .top { align-items: flex-end; margin-bottom: 20px; }
+    #renewal_page .renewal_sns_wrap .sns_wrap .top .ico_box { width: 40px; height: 40px; }
+
+    #renewal_page .pagination { margin-top: 40px; font-size: 20px; }
+    #renewal_page .pagination > a { flex-shrink: 0; font-size: 20px; }
+    #renewal_page .pagination .num_list { margin: 0 0.75em; }
+    #renewal_page .pagination .num_list li { margin: 0 10px; }
+    #renewal_page .pagination .num_list li a { width: auto; }
+
+    /*새소식 상세*/
+
+    #renewal_page.news_view .story_view_back { padding: 80px var(--grid_pd4) 20px; }
+    #renewal_page.news_view .story_view_back .ico { font-size: 26px; }
+
+    #renewal_page .story_view_tit .tit { font-size: 36px; }
+    #renewal_page .notice_view .view_top .cate { font-size: 11px; }
+    #renewal_page .notice_view .view_top .tit_wrap { flex-direction: column; margin-top: 5px; }
+    #renewal_page .notice_view .view_top .tit_wrap .tit_box { width: 100%; }
+    #renewal_page .notice_view .view_top .tit_wrap .tit { width: 100%; font-size: 18px; text-align: left; }
+    #renewal_page .notice_view .view_top .tit_wrap .date { width: 100%; margin-left: 0; margin-top: 10px; text-align: left; font-size: 10px; }
+
+    #renewal_page .notice_view .view_btn_wrap { display: none; margin-top: 50px; }
+    #renewal_page .notice_view .view_btn_wrap .box { width: 48%; }
+    #renewal_page .notice_view .view_btn_wrap .box .tit_box .desc { font-size: 18px; }
+    #renewal_page .notice_view .view_btn_wrap .box .tit_box .tit { font-size: 12px; }
+
+    /*뉴스레터*/
+    #renewal_page .story_li_wrap .story_li li .box { align-items: flex-end; grid-template-columns: minmax(0, 1fr) 32%; padding: 25px 10px; gap: 0 10px; }
+    #renewal_page .story_li_wrap .story_li li .box .txt_box .sub_txt { font-size: 11px; }
+    #renewal_page .story_li_wrap .story_li li .box .txt_box .main_txt { margin-top: 15px; }
+    #renewal_page .story_li_wrap .story_li li .box .txt_box .main_txt .tit { font-size: 16px; }
+    #renewal_page .story_li_wrap .story_li li .box .txt_box .main_txt .tit + .info{margin-top: 10px;}
+
+    /*뉴스레터 상세*/
+    #renewal_page .list_view_container .tit_box { font-size: 11px; }
+    #renewal_page .list_view_container .list_tit { font-size: 18px; }
+
+    /*FAQ*/
+    #renewal_page .faq_container { padding: 0 var(--grid_pd2) 50px; }
+    #renewal_page .faq_wrap .faq_box .box { padding: 15px 0; min-height: 100px; align-items: center; }
+    #renewal_page .faq_wrap .faq_box .box .cate { grid-template-columns: max(3.125vw, 20px) minmax(0, 1fr); font-size: 11px; }
+    #renewal_page .faq_wrap .faq_box .box .tit_box { grid-template-columns: max(3.125vw, 20px) minmax(0, 1fr) max(3.125vw, 20px); font-size: 16px; }
+    #renewal_page .faq_wrap .faq_box .box .tit_wrap { width: calc(100% - 25px); }
+    #renewal_page .faq_wrap .faq_box .box .arr { width: 16px; height: calc(16px*1.6); margin-top: -4px;}
+    #renewal_page .faq_wrap .faq_box .answer .a_box { grid-template-columns: max(3.125vw, 20px) minmax(0, 1fr); }
+    #renewal_page .faq_wrap .faq_box .answer .a_box .ico { font-size: 16px; }
+    #renewal_page .faq_wrap .faq_box .answer .a_box .txt { font-size: 13px; }
+
+    /*프로젝트 문의*/
+    #renewal_page .about_side_img { flex-direction: column; }
+    #renewal_page .about_side_img .about_txt_sect { width: 100%; }
+    #renewal_page .about_side_img .img { width: 65%; margin: 0 auto; }
+
+
+    /*1:1 문의*/
+    #renewal_page.inquiry .about_txt_sect { padding-bottom: 0; }
+    #renewal_page.inquiry .about_txt_sect .char_img { position: relative; right: auto; z-index: -1; width: 100%; margin-top: 30px; text-align: center; }
+    #renewal_page.inquiry .about_txt_sect .char_img img{width: 90%; }
+
+    #renewal_page .inquiry_sect { padding: 80px var(--grid_pd3); }
+    #renewal_page .inquiry_sect .top { padding-bottom: 30px; margin-bottom: 30px; }
+    #renewal_page .inquiry_sect .top .tit { margin-bottom: 10px; font-size: 25px; line-height: 1.3; }
+    #renewal_page .inquiry_sect .top .txt { font-size: 13px; }
+
+    #renewal_page .inquiry_sect .form_cont .form_box + .form_box { margin-top: 30px; padding-top: 30px; }
+    #renewal_page .inquiry_sect .form_cont .form_box > .tit { font-size: 15px; }
+
+    #renewal_page .inquiry_sect .form_cont .inp_cont { grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 20px; }
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap { width: 100%; grid-column: 1 / 3; }
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap .tit em { font-size: 11px; font-weight: 500; }
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap .inp_box,
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap.sel .select_box .box .select { border-width: 1px; border-radius: 5px; }
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap .inp_box { border-radius: 5px; }
+
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap.area .inp_box { min-height: 150px; }
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap.area .inp_box.long { min-height: 100px; }
+
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap .inp_box.file { border-radius: 0; }
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap .inp_box .filebox { border-width: 1px; border-radius: 5px; }
+    #renewal_page .inquiry_sect .form_cont .inp_cont .inp_wrap .inp_box.file .file_btn { margin-left: 5px; border-radius: 5px; }
+
+
+    #renewal_page .inquiry_sect .form_cont .chk_cont { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px 10px; }
+    #renewal_page .chk_box { font-size: 18px; }
+    #renewal_page .chk_box .txt { font-size: 14px; }
+
+    /*상시 채용*/
+    #renewal_page.career .about_txt_sect { padding-bottom: 0; }
+    #renewal_page.career .about_txt_sect .char_img { position: relative; right: auto; z-index: -1; width: 100%; margin-top: 30px; text-align: center; }
+    #renewal_page.career .about_txt_sect .char_img img{width: 75%;}
+
+    #renewal_page .sub_btn { margin-top: 35px; }
+
+
+    .sub #renewal_page .member_txt { padding: 0 var(--grid_pd2) 80px; }
+
+
+}
+
+/* 768 ~ 600 */
+@media screen and (max-width: 768px) and (min-width: 600px) {
+
+    /*about 소이정*/
+    #renewal_page .about_what .cont .txt_wrap .chat_wrap { width: 68%; }
+    #renewal_page .about_what .cont .img_wrap { bottom: -12%; width: 50%; }
+
+    /*소이정 사람들*/
+    #renewal_page .member_card .card_wrap { width: 260vw; }
+    #renewal_page .member_intro .member_wrap { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+    /*portfolio*/
+    #renewal_page .portfolio_top .robot1 { height: 50% }
+    #renewal_page .portfolio_top .robot2 { max-width: 470px; }
+    #renewal_page .portfolio_cont .tab_top { justify-content: center; }
+    #renewal_page .portfolio_cont .portfolio_li { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+    /*service*/
+    #renewal_page .service_top .tit_box .tit { font-size: 10.5vw; }
+
+    #renewal_page .creat_service .scene_wrap .scene_float { left: unset; right: 5%; transform: unset; }
+    #renewal_page .creat_service .scene_wrap .scene_float .scene_ico { top: 50%; pointer-events: none; }
+    #renewal_page .creat_service .do_list { padding-top: 160px; margin-bottom: -20px; }
+    #renewal_page .creat_service .do_list ul li { width: 55%; padding: 0; }
+    #renewal_page .creat_service .do_list ul li:nth-of-type(odd) { margin-left: 0; margin-right: auto; }
+
+    /*보유솔루션*/
+    #renewal_page .sol_tit_wrap .txt_box .txt { padding: 0 100px; }
+    /*상세*/
+    #renewal_page.sol_depth .sol_ico_cont .ico_wrap { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px 30px; }
+    #renewal_page .solution_container .security_cont .cont { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #renewal_page .solution_container .security_cont .cont .img_wrap { width: 65%; padding-top: 65%; }
+    #renewal_page .solution_container .security_cont .cont .txt_wrap { padding-top: 50%; grid-row: 1; }
+    #renewal_page .sol_container .sol_banner.sol1 > .img,
+    #renewal_page .sol_container .sol_banner.sol2 > .img, #renewal_page .sol_container .sol_banner > .img { height: 72%; }
+    #renewal_page .sol_container .sol_banner.sol6 > .img { height: 70%; }
+
+    #renewal_page .solution_container .core_cont .cont .box { flex-direction: row; align-items: center; }
+    #renewal_page .solution_container .core_cont .cont .box .img_wrap { width: 50%; padding-top: 40%; flex-shrink: 0; }
+    #renewal_page .solution_container .core_cont .cont .box .txt_wrap { margin-top: 0; margin-left: 30px; }
+
+    #renewal_page .solution_container .conven_cont .cont { grid-template-columns: 50% minmax(0, 1fr); }
+
+    /*새소식*/
+    #renewal_page .renewal_board_wrap .tab_top { justify-content: center; }
+
+    /*뉴스레터*/
+    #renewal_page.newsletter .tab_top { justify-content: center; }
+    #renewal_page .story_li_wrap .story_li li .box { align-items: center; }
+
+    /*FAQ*/
+    #renewal_page.faq .tab_top { justify-content: center; }
+
+    /*견적문의 머신*/
+    #renewal_page .machine_btm { padding-top: 75%; }
+
+
+}
+
+@media screen and (max-width: 500px){
+    #renewal_page .portfolio_top { padding: 42px 0 290px; }
+}

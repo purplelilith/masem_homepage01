@@ -1,0 +1,82 @@
+footer {
+    background-color: #222;
+    >div {
+        align-items: flex-start !important;
+        .left {
+            padding: 48px 0;
+            h3 {
+                width: 240px;
+                margin-bottom: 24px;
+                img {
+                    filter: brightness(0) invert(1); /* 거의 순백으로 보이게 */
+                }
+            }
+            .sns {
+                justify-content: flex-start;
+                gap: 24px;
+                li {
+                    width: 48px; height: 48px;
+                    border-radius: 50%;
+                    border: 1px solid #fff;
+                    color: #fff;
+                    display: flex;
+                    align-items: center; justify-content: center;
+                    font-size: 12px;
+                    
+                    &:hover {
+                        background-color: var(--brown02);
+                        color: var(--brown01);
+                        font-weight: 700;
+                        transition: background-color 0.8s ease;
+                    }
+                }
+            }
+        }
+        .right {
+            flex: 1;
+            font-size: 16px;
+            color: #fff;
+            text-align: center;
+            padding: 48px 0;
+            .footer_nav_wrap {
+                >ul{
+                    gap: 36px;
+                    align-items: flex-start;
+                    justify-content: flex-end;
+                    >li {
+                        >a {
+                            font-size: 20px;
+                            font-weight: 900;       
+                            color: var(--brown02);                 
+                        }
+                        .depth2 {
+                            margin-top: 16px;
+                            li {
+                                &:not(:last-child) {
+                                    margin-bottom: 12px;
+                                }
+                                a{
+                                    span {
+                                        font-family: "Pretendard", sans-serif;
+                                        font-weight: 600;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .copy {
+        border-top: 1px solid #fff;
+        padding-bottom: 48px;
+        p {
+           padding-top: 12px;
+           color: #fff;
+           font-size: 10px;
+           text-align: right;
+        }
+    }
+}

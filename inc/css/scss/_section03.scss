@@ -1,0 +1,29 @@
+.section03 {
+  background-image: linear-gradient(to bottom, #fff, var(--blue03));
+  position: relative;
+  .title {
+    text-align: center;
+    padding-top: 150px;
+    color: var(--brown01);
+    position: relative;
+    z-index: 4;
+    /* opacity: 0; */
+    p {
+      position: relative;
+      clip-path: inset(100% 0 0 0);
+      will-change: clip-path;
+      transform: translateY(8px);
+      opacity: 0.001;
+    }
+  }
+ .shape-rotator { 
+    width: 500px; 
+    position: absolute;
+    left: 50%; bottom: 100px;
+    transform: translateX(-50%);
+    .shape { 
+        width: 100%; height: auto; display: block; 
+    }
+  }
+
+}

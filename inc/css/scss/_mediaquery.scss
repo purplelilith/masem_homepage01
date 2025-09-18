@@ -1,0 +1,111 @@
+@use "./mixin" as mixin;
+
+@include mixin.tablet {
+    .main_visual {
+        .main_sky {
+            .title {
+                top: 120px;
+            }
+            .main_video {
+                width: 90%;
+            }
+        }
+    } // 메인 첫번째 비주얼
+    .section01 {
+        .masujung {
+            width: 700px;
+        }
+    }
+    .section02 {
+        .bottom {            
+            .swiper_sec02 {
+                li {
+                    &:hover {
+                        .tit_box {
+                            .tit_kr {
+                                font-size: 2.4vw !important;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include mixin.mobile {
+    .main_visual {
+        .main_sky {
+            .title {
+                top: 10%;
+                line-height: 1.2;
+            }
+            .main_video {
+               position: absolute;   // 이미 absolute라면 생략 가능
+                width: 800px;         // 고정폭
+                left: calc(50% - 400px); // 50%에서 반너비만큼 빼기
+                right: auto;          // 기존 right:0 같은 규칙 무력화
+                margin: 0;            // 이전 margin:auto 영향 제거
+                display: block;       // 안전
+            }
+        }
+    }// 메인 첫번째 비주얼
+    .section01 {
+        .masujung {
+            width: 100%;
+            bottom: 0;
+        }
+        .sec01_txtbox {
+            align-items: flex-start;
+            padding-top: 120px;
+            .sec01_bubble {
+                padding-left: 16px;
+            }
+        } 
+    }
+    .section02 {
+        .bottom {     
+            flex-direction: column;     
+            gap: 24px;  
+            .swiper_sec02 {
+                width: 90%;
+                ul {
+                    li { 
+                        height: 240px !important;
+                        display: flex; gap: 16px;
+                        padding: 16px;
+                        .icon {
+                            width: 80px; height: 80px;
+                        }
+                        .tit_box {
+                            flex: 1;
+                        }
+                        &:hover {
+                            .tit_box {
+                                .tit_kr {
+                                    font-size: 5vw;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .magic_pot_wrap {
+            display: none;
+        }
+    }
+    .section03 {
+        .sec03_magic_pot {
+            width: 60%;
+            position: absolute;
+            z-index: 2;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: 50px;
+            video {
+                width: 100%;
+            }
+        }
+    }
+}

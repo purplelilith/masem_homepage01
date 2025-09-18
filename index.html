@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html xmlns="https://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta name="format-detection" content="telephone=no"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 , user-scalable=no"/>
+    <!-- <link rel="manifest" href="/manifest.json"> -->
+
+    <!--   //파비콘 지정 코드 - 추후 정리//
+    <link rel="shortcut icon" type="image/x-icon" href="/favi_org.svg?v=2">
+    <link rel="icon" type="image/x-icon" href="/favi_org.svg">
+    <link rel="apple-touch-icon" sizes="114x114" href="/favi_org.png"> -->
+
+    <meta property="og:type" content="website"/>
+	<meta property="og:site_name" content="마셈">
+
+    <script>
+    // 현재 URL에 /masem/이 포함되면 베이스를 /masem/ 로, 아니면 /
+    (function () {
+        var slug = 'masem';
+        var base = location.pathname.indexOf('/' + slug + '/') > -1 ? '/' + slug + '/' : '/';
+        var el = document.createElement('base');
+        el.setAttribute('href', base);
+        document.head.prepend(el);
+    })();
+    </script>
+
+    <!--   // 구글링에서 검색되는 정보들 - 추후 정리//
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "마셈",
+            "url": "", -> 홈페이지 주소
+            "logo": {
+                "@type": "ImageObject",
+                "url": "", 홈페이지 로고 주소 (경로가 아닌 주소값)
+                "width": "190",
+                "height": "60"
+            },
+            "sameAs": [
+                "기타 인스타그램이나 유튜브 아이디 여기에 넣으면 됨",
+                "추가 SNS 계정"
+            ]
+        }
+    </script> -->
+
+
+    <!-- <meta property="og:url" content="https://www.soijeong.com/about"/>
+
+
+    <meta name="description" content="웹에이전시 소이정 | 홈페이지 제작, 반응형웹, 맞춤형 웹솔루션 기획·디자인·개발까지 종합 제공. 디지털 혁신으로 성공적인 온라인 비즈니스를 만드세요."/>
+    <meta property="og:description" content="웹에이전시 소이정 | 홈페이지 제작, 반응형웹, 맞춤형 웹솔루션 기획·디자인·개발까지 종합 제공. 디지털 혁신으로 성공적인 온라인 비즈니스를 만드세요."/>
+
+    <meta property="og:keywords" content="소이정, SOIJEONG, 웹에이전시, 디지털 에이전시, 브랜드 아이덴티티, UIUX 디자인, 웹사이트 제작,디지털에이전시,디자인 에이전시,디자인에이전시,웹디자인,웹디자인에이전시,홈페이지 제작,웹사이트 리뉴얼,홈페이지 리뉴얼,3D디자인,웹디자인,BX디자인,UIUX설계,병원홈페이지제작,병원 홈페이지 제작,병원 홈페이지 리뉴얼"/>
+    <meta name="keywords" content="소이정, SOIJEONG, 웹에이전시, 디지털 에이전시, 브랜드 아이덴티티, UIUX 디자인, 웹사이트 제작,디지털에이전시,디자인 에이전시,디자인에이전시,웹디자인,웹디자인에이전시,홈페이지 제작,웹사이트 리뉴얼,홈페이지 리뉴얼,3D디자인,웹디자인,BX디자인,UIUX설계,병원홈페이지제작,병원 홈페이지 제작,병원 홈페이지 리뉴얼">
+
+	<meta property="og:title" content=" 홈페이지 제작 · 반응형 홈페이지 · CMS 개발 | 소이정 디지털&디자인 에이전시"/>
+    <meta property="og:image" content="/inc/og.png"/>
+
+
+    <link rel="canonical" href="https://www.soijeong.com/about">  -->
+    <!-- <meta name='viewport' content='initial-scale=1, viewport-fit=cover'> -->
+
+
+    <!-- <script src="https://kit.fontawesome.com/개인폰트어썸ID입력.js" crossorigin="anonymous"></script> -->
+    <!--<link as="style" rel="preload" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.5/dist/web/static/pretendard-dynamic-subset.css" rel="stylesheet"/>-->
+
+
+
+
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/xeicon@2.3.3/xeicon.min.css">
+    <link rel="preload" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"></noscript>
+    <link href="//fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/hangul-js/hangul.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- AOS CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+
+    <title>마셈</title>
+
+
+    <link rel="stylesheet" href="inc/css/reset.css"/>
+    <link rel="stylesheet" href="inc/css/main.css"/>
+    <script src="inc/js/custom_main.js"></script>
+    <script src="inc/js/include.js"></script>
+
+</head>
+
+<body>
+<header data-include="partials/header.html"></header>
+<main class="main">    
+    <section class="main_visual">
+        <div class="main_sky">
+            <img class="bg" src="inc/img/101.jpg" alt="">       
+            
+            <img class="cloud_left" src="inc/img/Realistic Clouds Overlay 2.png" alt="">
+            <p class="title title01 font-900">마르지 않는 <br class="mo_only">마법의 샘</p>     
+            <div class="main_video">
+                <video id="intro" autoplay loop muted>
+                    <source src="./inc/img/masem_intro.webm" type="video/webm">
+                </video>
+            </div>
+            <img class="cloud_right" src="./inc/img/Realistic Clouds Overlay 15.png" alt="">            
+        </div>
+    </section>
+
+        
+    <section class="section01">
+        <img class="masujung" src="./inc/img/masujung.png" alt="">
+        <div class="sec01_txtbox">
+            <ul class="sec01_bubble">
+                <li class="bubble">
+                    <p class="title04 font-600">환영합니다!</p>
+                </li>
+                <li class="bubble">
+                    <p class="title04 font-600">원하는 것이 무엇입니까?</p>
+                </li>
+                <li class="bubble">
+                    <p class="title04 font-600">원하는 것이 무엇이든</p>
+                </li>
+                <li class="bubble">
+                    <p class="title04 font-600">딱 맞는 솔루션을 드립니다.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section class="section02">
+        <div class="bg">
+            <img src="./inc/img/truck.png" alt="">
+        </div>
+        <div>
+            <div class="container_wrap sec02_title">
+                <p class="title03 font-800">아이디어와 열정이 마르지않고 </p>
+                <p class="title03 font-800">생각의 진화와 끈기있는 실행력으로</p> 
+                <p class="title03 font-800">마법처럼 보이는 결과물들을 만들어요.</p>
+            </div>
+            <div class="bottom flex">
+                <div>
+                    <p class="title05 font-700">우리는 이런 일을 해요.</p>
+                    <button class="title06 font-900">
+                        EXPLORE +
+                    </button>
+                </div>
+                <div class="swiper swiper_sec02">
+                    <ul class="swiper-wrapper">
+                        <li class="swiper-slide">
+                            <div class="icon">
+                                <div class="circle">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-hidden="true">
+                                    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10">
+                                        <path class="st0" d="M38.7,55.2H7.5c-2.7,0-4.9-2.2-4.9-4.9V30c0-2.7,2.2-4.9,4.9-4.9h31.2c2.7,0,4.9,2.2,4.9,4.9v20.3
+                                            C43.6,53,41.4,55.2,38.7,55.2z"/>
+                                        <line class="st0" x1="48.5" y1="45" x2="43.6" y2="45"/>
+                                        <line class="st0" x1="48.5" y1="35.3" x2="43.6" y2="35.3"/>
+                                        <path class="st0" d="M57.2,54.1l-6.7-2.4c-1.2-0.4-2.1-1.6-2.1-2.9V31.5c0-1.3,0.8-2.5,2.1-2.9l6.7-2.4c2-0.7,4.2,0.8,4.2,2.9v22.1
+                                            C61.3,53.3,59.2,54.8,57.2,54.1z"/>
+                                        <path class="st0" d="M22.4,25.1h-9.8v-2.7c0-2.7,2.2-4.9,4.9-4.9h0c2.7,0,4.9,2.2,4.9,4.9V25.1z"/>
+                                        <path class="st0" d="M17.5,17.5c0-2.7,2.2-4.8,4.8-4.8h13.7"/>
+                                        <circle class="st0" cx="39.9" cy="12.7" r="3.8"/>
+                                        <path class="st0" d="M30.1,37l-6.9-4c-2.4-1.4-5.5,0.4-5.5,3.2v7.9c0,2.8,3,4.6,5.5,3.2l6.9-4C32.5,41.9,32.5,38.4,30.1,37z"/>
+                                    </g>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="tit_box">
+                                <span class="font-600">Video / Animation</span>
+                                <p class="tit_kr title06 font-500">비디오 / 애니메이션 제작</p>
+                                <p class="description desc01">
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                </p>
+                            </div>
+                        </li>
+                        <li class="swiper-slide">
+                            <div class="icon">
+                                <div class="circle">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-hidden="true">
+                                        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"> 
+                                            <polyline class="st0" points="52.99 41.64 52.99 61.03 4.27 61.03 4.27 2.97 52.99 2.97 52.99 33.29"/>
+                                            <line class="st0" x1="4.27" y1="14.07" x2="53" y2="14.07"/>
+                                            <line class="st0" x1="42.77" y1="8.48" x2="47.46" y2="8.48"/>
+                                            <line class="st0" x1="33.32" y1="8.48" x2="38" y2="8.48"/>
+                                            <path class="st0" d="M40.23,44.02l15.58-13.09c.95-.8,2.35-.74,3.23.14s.93,2.27.14,3.23l-13.1,15.59"/>
+                                            <path class="st0" d="M36.13,45.88c2.39-2.39,6.13-2.52,8.36-.29s2.1,5.97-.29,8.36c-2.39,2.39-11.13,3.06-11.13,3.06,0,0,.67-8.75,3.06-11.13Z"/>
+                                            <polyline class="st0" points="44.25 40.63 10.27 40.63 10.27 18.77 46.99 18.77 46.99 38.33"/>
+                                            <polyline class="st0" points="30.66 40.63 20.46 30.43 10.27 40.63"/>
+                                            <polyline class="st0" points="26.81 36.79 38.1 25.49 46.99 34.39"/>
+                                            <line class="st0" x1="10.27" y1="46.44" x2="29.35" y2="46.44"/>
+                                            <line class="st0" x1="10.27" y1="51.73" x2="29.35" y2="51.73"/>
+                                            <line class="st0" x1="10.27" y1="57.02" x2="29.35" y2="57.02"/>
+                                        </g>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="tit_box">
+                                <span class="font-600">Digital Design</span>
+                                <p class="tit_kr title06 font-500">디지털 디자인</p>
+                                <p class="description desc01">
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                </p>
+                            </div>                            
+                        </li>
+                        <li class="swiper-slide">
+                            <div class="icon">
+                                <div class="circle">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-hidden="true">
+                                        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10">
+                                            <polyline class="st0" points="21.3,33.7 15.7,30.5 15.7,11.6 15.7,11.6 32,2.2 48.3,11.6 48.3,11.6 48.3,30.5 42.7,33.7 	"/>
+                                            <polyline class="st0" points="15.7,11.6 32,21 48.3,11.6 	"/>
+                                            <line class="st0" x1="32" y1="29.7" x2="32" y2="21"/>
+                                            <circle class="st0" cx="32" cy="45.8" r="16.1"/>
+                                            <path class="st0" d="M22.8,39.6h4.1c1.7,0,3.2,1.4,3.2,3.2v0c0,1.7-1.4,3.2-3.2,3.2h-4.1"/>
+                                            <path class="st0" d="M22.8,46h4.1c1.7,0,3.2,1.4,3.2,3.2v0c0,1.7-1.4,3.2-3.2,3.2h-4.1"/>
+                                            <path class="st0" d="M36.7,52.3h-2.8V39.2h2.8c2.5,0,4.4,2,4.4,4.4v4.2C41.2,50.3,39.2,52.3,36.7,52.3z"/>
+                                        </g>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="tit_box">
+                                <span class="font-600">3D Scan / Modeling</span>
+                                <p class="tit_kr title06 font-500">3D 스캔 / 모델링</p>
+                                <p class="description desc01">
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                </p>
+                            </div>                             
+                        </li>
+                        <li class="swiper-slide">
+                            <div class="icon">
+                                <div class="circle">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"  role="img" aria-hidden="true">
+                                        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10">
+                                            <circle class="st0" cx="32" cy="32" r="23.41"/>
+                                            <path class="st0" d="M15.67,27.72c-4.37,1.08-7.08,2.6-7.08,4.28,0,3.3,10.48,5.98,23.41,5.98s23.41-2.68,23.41-5.98c0-1.83-3.21-3.46-8.27-4.56"/>
+                                            <polyline class="st0" points="21.48 32.59 21.48 16.18 28.23 16.18 28.23 32.59"/>
+                                            <polyline class="st0" points="28.23 32.59 28.23 21.16 36.54 21.16 36.54 32.59"/>
+                                            <polyline class="st0" points="36.54 32.59 36.54 16.18 41.34 16.18 41.34 32.59"/>
+                                            <polyline class="st0" points="41.34 32.59 41.34 23.9 47.14 23.9 47.14 32.59"/>
+                                            <polyline class="st0" points="15.67 32.59 15.67 23.9 21.48 23.9 21.48 32.59"/>
+                                            <line class="st0" x1="24.36" y1="19.38" x2="25.35" y2="19.38"/>
+                                            <line class="st0" x1="24.36" y1="22.96" x2="25.35" y2="22.96"/>
+                                            <line class="st0" x1="24.36" y1="26.53" x2="25.35" y2="26.53"/>
+                                            <line class="st0" x1="31.01" y1="24.15" x2="31.01" y2="24.74"/>
+                                            <line class="st0" x1="33.76" y1="24.15" x2="33.76" y2="24.74"/>
+                                            <line class="st0" x1="31.01" y1="27.66" x2="31.01" y2="28.25"/>
+                                            <line class="st0" x1="33.76" y1="27.66" x2="33.76" y2="28.25"/>
+                                            <line class="st0" x1="41.34" y1="19.09" x2="39.4" y2="19.09"/>
+                                            <line class="st0" x1="41.34" y1="21.93" x2="39.4" y2="21.93"/>
+                                            <line class="st0" x1="55.41" y1="32" x2="59.02" y2="32"/>
+                                            <polyline class="st0" points="59.02 13.51 59.02 32 59.02 50.49"/>
+                                            <rect class="st0" x="56.18" y="7.84" width="5.67" height="5.67"/>
+                                            <rect class="st0" x="56.18" y="50.49" width="5.67" height="5.67"/>
+                                            <line class="st0" x1="8.59" y1="32" x2="4.98" y2="32"/>
+                                            <polyline class="st0" points="4.98 50.49 4.98 32 4.98 13.51"/>
+                                            <rect class="st0" x="2.14" y="50.49" width="5.67" height="5.67" transform="translate(9.96 106.65) rotate(180)"/>
+                                            <rect class="st0" x="2.14" y="7.84" width="5.67" height="5.67" transform="translate(9.96 21.35) rotate(180)"/>
+                                        </g>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="tit_box">
+                                <span class="font-600">AR / VR</span>
+                                <p class="tit_kr title06 font-500">증강현실 / 가상현실</p>
+                                <p class="description desc01">
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                </p>
+                            </div>                             
+                        </li>
+                        <li class="swiper-slide">
+                            <div class="icon">
+                                <div class="circle">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-hidden="true">
+                                        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10">
+                                            <line class="st0" x1="28.59" y1="45.09" x2="23.53" y2="45.09"/>
+                                            <line class="st0" x1="43.7" y1="35.05" x2="43.7" y2="24.91"/>
+                                            <path class="st0" d="M23.52,24.91v7.04c-.71-.45-1.6-.66-2.59-.48-1.28.23-2.38,1.19-2.75,2.44-.73,2.45,1.09,4.69,3.43,4.69.71,0,1.36-.2,1.9-.54v7.02h-15.47c-2.59,0-4.68-2.1-4.68-4.68v-15.49"/>
+                                            <path class="st0" d="M23.52,11.78c.71-.45,1.6-.66,2.59-.48,1.28.23,2.38,1.19,2.75,2.44.73,2.45-1.09,4.69-3.43,4.69-.71,0-1.36-.2-1.9-.54v7.02h-7.02c.34-.54.54-1.2.54-1.9,0-1.99-1.61-3.6-3.6-3.6s-3.6,1.61-3.6,3.6c0,.7.2,1.36.54,1.9H3.36v-15.47c0-2.59,2.1-4.68,4.68-4.68h15.47v7.02Z"/>
+                                            <path class="st0" d="M23.52,4.75h15.49c2.59,0,4.68,2.1,4.68,4.68v15.47h-7.02c.45.71.66,1.6.48,2.59-.23,1.28-1.19,2.38-2.44,2.75-2.45.73-4.69-1.09-4.69-3.43,0-.71.2-1.36.54-1.9h-7.04"/>
+                                            <path class="st0" d="M34.29,35.05h20.63c3.15,0,5.71,2.56,5.71,5.71v14.69c0,2.1-1.7,3.8-3.8,3.8h0c-1.25,0-2.42-.61-3.13-1.64l-3.32-4.8c-.8-1.16-2.12-1.85-3.53-1.85h-4.49c-1.41,0-2.73.69-3.53,1.85l-3.32,4.8c-.71,1.03-1.88,1.64-3.13,1.64h0c-2.1,0-3.8-1.7-3.8-3.8v-14.69c0-3.15,2.56-5.71,5.71-5.71Z"/>
+                                            <line class="st0" x1="52.75" y1="47.38" x2="52.75" y2="46.65"/>
+                                            <line class="st0" x1="52.69" y1="40.45" x2="52.69" y2="39.71"/>
+                                            <line class="st0" x1="48.89" y1="43.58" x2="49.62" y2="43.57"/>
+                                            <line class="st0" x1="55.82" y1="43.52" x2="56.55" y2="43.52"/>
+                                            <line class="st0" x1="36.53" y1="47.52" x2="36.46" y2="39.85"/>
+                                            <line class="st0" x1="32.66" y1="43.72" x2="40.33" y2="43.65"/>
+                                        </g>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="tit_box">
+                                <span class="font-600">Interactive Content / Game</span>
+                                <p class="tit_kr title06 font-500">인터렉티브 콘텐츠 / 게임</p>
+                                <p class="description desc01">
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                </p>
+                            </div>                             
+                        </li>
+                        <li class="swiper-slide">
+                            <div class="icon_ebook icon">
+                                <div class="circle">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"  role="img" aria-hidden="true">
+                                        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10">
+                                            <path class="st0" d="M47.9,37.4v19.8c0,1.7-1.4,3.1-3.1,3.1H13.7c-1.7,0-3.1-1.4-3.1-3.1V6.8c0-1.7,1.4-3.1,3.1-3.1h31.2
+                                                c1.7,0,3.1,1.4,3.1,3.1V18"/>
+                                            <line class="st0" x1="10.6" y1="54.7" x2="47.9" y2="54.7"/>
+                                            <path class="st0" d="M38.1,19.5c-6.9-3.9-15.2,0-15.2,0V39c0,0,8.4-3.9,15.2,0V19.5z"/>
+                                            <path class="st0" d="M38.1,19.5c6.9-3.9,15.2,0,15.2,0V39c0,0-8.4-3.9-15.2,0V19.5z"/>
+                                            <line class="st0" x1="16.4" y1="43.8" x2="31.3" y2="43.8"/>
+                                            <line class="st0" x1="16.4" y1="48.5" x2="38.7" y2="48.5"/>
+                                            <line class="st0" x1="16.4" y1="8.4" x2="26.2" y2="8.4"/>
+                                            <line class="st0" x1="16.4" y1="12.4" x2="38.7" y2="12.4"/>
+                                        </g>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="tit_box">
+                                <span class="font-600">Web / App / Site / Digital-Book</span>
+                                <p class="tit_kr title06 font-500">웹 / 앱 / 사이트 / e북</p>
+                                <p class="description desc01">
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                    저희는 애니메이션을 만들고요 어쩌구저쩌구 블라블라
+                                </p>
+                            </div> 
+                            
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="magic_pot_wrap">
+            <video class="magic_pot" src="./inc/img/magic_pot_mint_particle_0917_alpha.webm" autoplay muted playsinline loop preload="auto"></video>
+        </div>
+    </section>
+    <section class="section03">
+        <div class="title font-900 title03">
+            <p>무엇을 원하든지</p>  
+            <p>최적의 솔루션을 피팅하고</p>
+            <p>최상의 결과물을 드립니다.</p> 
+            <!-- <p>지금 터치하세요!</p> -->
+        </div>
+        <div class="shape-rotator">
+            <svg viewBox="0 0 400 400" class="shape" aria-hidden="true">
+                <defs>
+                <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop id="g1" offset="0%"  stop-color="#57dfff"/>
+                    <stop id="g2" offset="100%" stop-color="#2b56fd"/>
+                </linearGradient>
+                </defs>
+                <path id="morphPath" fill="url(#grad)"></path>
+            </svg>
+        </div>
+        <div class="mo_only sec03_magic_pot" >
+            <video data-aos="fade-up" src="./inc/img/magic_pot_mint_particle_0917_alpha.webm" autoplay muted playsinline loop preload="auto"></video>
+        </div>
+    </section>
+
+</main>
+<footer>
+    <div class="container_wrap flex">
+        <div class="left">
+            <h3><img src="./inc/img/logo.png" alt=""></h3>
+            <p>마셈</p>
+            <ul class="flex sns">
+                <li><a href="">유튭</a></li>
+                <li><a href="">인스타</a></li>
+                <li><a href="">지도</a></li>
+            </ul>
+        </div>
+        <div class="right pc_only">
+            <div class="footer_nav_wrap" data-include="partials/nav.html">
+            </div>
+        </div>
+    </div>
+    <div class="copy container_wrap">
+        <p>2025 copyright Masem reserved</p>
+    </div>
+</footer>
+
+<script src="inc/js/common.js"></script>
+<script>
+    AOS.init({
+        once: true,      // 한 번만 재생 (원하면 false)
+        duration: 600,   // 각 애니메이션 길이
+        easing: 'ease-out',
+        once: false,   // 다시 올라오면 또 실행
+        mirror: true,  // 스크롤로 지나칠 때 아웃 애니메이션
+        offset: 100
+    });
+</script>
+</body>
+
+</html>
+

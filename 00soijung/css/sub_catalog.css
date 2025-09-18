@@ -1,0 +1,158 @@
+@charset "utf-8";
+
+:root {
+
+    --catalogSectTit: 3.4vw;
+    --catalogSectTxt: max(1.5vw, 30px);
+    --catalogEnTxt: 3vw;
+    --catalogPd1: 15vw;
+
+
+}
+
+.catalog_3d_header {position: fixed; left: 0; top: 0; width: 100%; height: var(--hd_h); padding: 0 var(--grid_pd2); background-color: #080A10; z-index: 30}
+.catalog_3d_header .in {display: flex; align-items: center; justify-content: space-between; height: 100%}
+.catalog_3d_header .logo {width: 16rem; display: flex; align-items: center}
+.catalog_3d_header .logo svg {width: 100%; height: auto}
+.catalog_3d_header .nav {color: #fff; display: flex; align-items: center; font-size: max(0.6vw,18px); font-weight: 500}
+.catalog_3d_header .nav li + li {margin-left: 3em}
+.catalog_3d_header .btn {display: flex; align-items: center; justify-content: center; padding: 0.6em 1.5em;font-size: max(0.6vw,18px); font-weight: 700; color: #fff; background-color: var(--org); border-radius: 100px}
+.catalog_3d_header .btn svg {width: 0.6vw; height: auto; fill: #fff; margin-left: 0.9em}
+
+
+#renewal_page.catalog_3d {background-color: #080A10; color: #fff}
+#renewal_page.catalog_3d .en_cont_txt + .tit {margin-top: 2.75vw}
+#renewal_page.catalog_3d .sect_tit_box .tit {font-size: var(--catalogSectTit); font-weight: 700; line-height: 1.3}
+#renewal_page.catalog_3d .sect_tit_box .tit.col {color: var(--org)}
+#renewal_page.catalog_3d .sect_tit_box .txt {font-size: var(--catalogSectTxt); font-weight: 300; margin-top: 2.25em}
+#renewal_page.catalog_3d .en_cont_txt {font-size: var(--catalogEnTxt); line-height: 1.2}
+
+#renewal_page.catalog_3d .visual_sect {position: relative; width: 100%}
+#renewal_page.catalog_3d .visual_sect .bg_txt {position: absolute; left: 50%; top: 45%; transform: translate(-50%,-50%) ;font-size: 10vw; color: #BCBCBC; font-weight: 500; white-space: nowrap; line-height: 1}
+#renewal_page.catalog_3d .visual_sect .txt_box {position: absolute; left: 3%; top: calc(55% + 5vw); transform: translateY(-50%); font-size: 1vw; font-weight: 300; line-height: 1.2}
+#renewal_page.catalog_3d .visual_sect .swiper-slide {height: calc(100vh - var(--hd_h))}
+
+#renewal_page.catalog_3d .visual_sect .slide_move { position: absolute; bottom: 5%; left: 3%; display: flex; align-items: center; justify-content: flex-end; z-index: 20; color: #fff; max-width: 100%}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination { display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; text-align: left; position: static }
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination .num_box {font-size: 16px; width: 4em;font-weight:500; display: flex;  align-items: center; font-family: var(--Outfit); margin-left: 20px}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination .num_box span {line-height: 1}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination .num_box .slash { font-weight: 300; font-size: 1.8rem; margin: 0 7px; opacity: 0.6}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination .num_box .swiper-pagination-total {opacity: 0.6}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination .btn {width: 16px; height: 16px; margin-left: 20px ;display: inline-block; position: relative;}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination .btn.play svg.stop{ display: none}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination .btn.play svg.play{ display: block}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination .btn svg {position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 1rem; fill: #fff}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination .btn svg.play {display: none}
+#renewal_page.catalog_3d .visual_sect .slide_move .arr { display: flex; align-items: center; justify-content: flex-start; font-size: 13px; fill: #fff; z-index: 10; cursor: pointer; margin-left: 20px;}
+#renewal_page.catalog_3d .visual_sect .slide_move .arr .swiper_btn { display: flex; align-items: center; justify-content: center; cursor: pointer; margin-left: 6rem}
+#renewal_page.catalog_3d .visual_sect .slide_move .arr .swiper_btn + .swiper_btn { margin-left: 13px; }
+#renewal_page.catalog_3d .visual_sect .slide_move .arr .swiper_btn svg .cls-1 { stroke-width: 0px; fill: none}
+#renewal_page.catalog_3d .visual_sect .slide_move .arr .swiper_btn svg .cls-2 { fill: none; stroke: #fff; stroke-miterlimit: 10; stroke-width: 10px; transition: stroke .3s}
+#renewal_page.catalog_3d .visual_sect .slide_move .swiper-pagination-current {min-width: 0.7em}
+#renewal_page.catalog_3d .visual_sect .swiper-progress-bar{display: block; position: relative; z-index: 1; width:30rem; height: 2px; }
+#renewal_page.catalog_3d .visual_sect .swiper-progress-bar .slide_progress-bar {position: absolute; height: 2px;  width: auto; clear: both;  left: 0; right: 0; transition: background .3s}
+#renewal_page.catalog_3d .visual_sect .swiper-progress-bar .slide_progress-bar.bg {background: #fff; opacity: 0.2}
+#renewal_page.catalog_3d .visual_sect .swiper-progress-bar .slide_progress-bar.loading { left: 0; right: auto; background: #fff; height: 100%; width: 0; transition: 0s 0.1s width linear;}
+#renewal_page.catalog_3d .visual_sect .swiper-progress-bar .slide_progress-bar.loading.no_ani {width: 0% !important; transition: none !important;}
+#renewal_page.catalog_3d .visual_sect .swiper-progress-bar.animate .slide_progress-bar.loading {width: 100%; transition-delay: unset; transition: width var(--transition-duration, 0s) linear;}
+#renewal_page.catalog_3d .visual_sect.swiper-progress-bar.animate .slide_progress-bar.loading { transition: width var(--transition-duration, 0s) linear;}
+
+
+#renewal_page.catalog_3d .what_sect {padding: var(--catalogPd1) var(--grid_pd4) 0}
+#renewal_page.catalog_3d .what_sect .iframe_box {margin-top: 3vw; overflow: hidden; border-radius: 1vw}
+#renewal_page.catalog_3d .what_sect .iframe_box img {width: 100%}
+
+#renewal_page.catalog_3d .what_sect .ico_wrap {margin-top: 6vw ; }
+#renewal_page.catalog_3d .what_sect .ico_wrap .txt {font-size: var(--catalogSectTxt); text-align: center}
+#renewal_page.catalog_3d .what_sect .ico_wrap .ico_list { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1vw 0; width: 95%; margin: 3vw auto 0}
+#renewal_page.catalog_3d .what_sect .ico_wrap .ico_list li {display: flex; align-items: center}
+#renewal_page.catalog_3d .what_sect .ico_wrap .ico_list li .ico {width: 1.2vw; height: 1.2vw;}
+#renewal_page.catalog_3d .what_sect .ico_wrap .ico_list li .ico svg {width: 100%; height: 100%}
+#renewal_page.catalog_3d .what_sect .ico_wrap .ico_list li .ico_txt {font-size: max(0.65vw,20px); margin-left: 1vw}
+
+#renewal_page.catalog_3d .recom_sect {position: relative; height: 100vh;}
+#renewal_page.catalog_3d .recom_sect .center_txt {position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%) ;white-space: nowrap; font-size: var(--catalogSectTit); font-weight: 700}
+#renewal_page.catalog_3d .recom_sect .txt_list {position: absolute; left: 50%; top: 70%; transform: translate(-50%,0%) ;white-space: nowrap; font-size: 2vw; font-weight: 300;  opacity: 0}
+#renewal_page.catalog_3d .recom_sect .txt_list li {display: flex; align-items: center; justify-content: center; height: calc(3.4vw * 2); font-weight: 700}
+
+#renewal_page.catalog_3d .recom_sect .txt_list .img {width: 0; overflow: hidden; display: inline-block; opacity: 0; padding:0 0.2em}
+#renewal_page.catalog_3d .recom_sect .txt_list .txt {
+    color: #fff;
+    -webkit-mask-image: -webkit-gradient(linear,left top,right top,color-stop(33.3%,white),color-stop(66.6%,rgba(255,255,255,0.1)));
+    -webkit-mask-image: linear-gradient(90deg,white 33.3%,rgba(255,255,255,0.1) 66.6%);
+    mask-image: -webkit-gradient(linear,left top,right top,color-stop(33.3%,white),color-stop(66.6%,rgba(255,255,255,0.1)));
+    mask-image: linear-gradient(90deg,white 33.3%,rgba(255,255,255,0.1) 66.6%);
+    -webkit-mask-position: 100% 100%;
+    mask-position: 100% 100%;
+    -webkit-mask-size: 300% 100%;
+    mask-size: 300% 100%;
+
+}
+
+
+
+
+
+
+#renewal_page.catalog_3d .smare_sect .sect_tit_box {padding: 0 var(--grid_pd2)}
+#renewal_page.catalog_3d .smare_sect .cont_box {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1vw; padding: 0 var(--grid_pd1); margin-top: 4vw}
+#renewal_page.catalog_3d .smare_sect .cont_box .img {overflow: hidden ;position: relative; padding-top: 58%; border-radius: 0.5vw}
+#renewal_page.catalog_3d .smare_sect .cont_box .img * {position: absolute; left: 0; top: 0; object-fit: cover; object-position: center; width: 100%; height: 100%}
+
+#renewal_page.catalog_3d .growth_sect {padding: var(--catalogPd1) var(--grid_pd2); background-color: #fff; color: #080A10}
+#renewal_page.catalog_3d .growth_sect .cont_box {display: flex; justify-content: space-between; margin-top: 5vw}
+#renewal_page.catalog_3d .growth_sect .cont_box .cont {text-align: center}
+#renewal_page.catalog_3d .growth_sect .cont_box .cont .num_box {font-size: 1.5vw; line-height: 1; font-weight: 700}
+#renewal_page.catalog_3d .growth_sect .cont_box .cont .num_box .num {font-size: 6vw; font-weight: 700}
+#renewal_page.catalog_3d .growth_sect .cont_box .cont .txt {margin-top: 1.2vw; font-size: 1.2vw; text-align: center}
+
+#renewal_page.catalog_3d .inter_view_sect {padding-top: var(--catalogPd1)}
+#renewal_page.catalog_3d .inter_view_sect .sect_tit_box {text-align: center}
+
+#renewal_page.catalog_3d .inter_view_sect .slide_box {display: flex; margin-top: 5vw; padding: 0 var(--grid_pd1)}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont {display: flex; flex-direction: column; flex: 1; padding:2vw; border-radius: 0.5vw; background-color: #F5F9FF; color: #080A10}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont +.cont {margin-left: 1vw}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont .cont_tit {font-size: 1vw; font-weight: 700; line-height: 1.5}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont .cont_txt {font-size: max(0.7vw, 18px); margin-bottom: 2.5vw; margin-top: 1vw}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont .bot_box {display: flex; align-items: center; margin-top: auto}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont .bot_box .ico {width: 1.8vw;}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont .bot_box .ico img {width: 100%}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont .bot_box .txt_box {margin-left: 15px}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont .bot_box .txt_box .tit {font-size: max(0.55vw,15px); font-weight: 700}
+#renewal_page.catalog_3d .inter_view_sect .slide_box .cont .bot_box .txt_box .txt {font-size: max(0.55vw,15px); margin-top: 3px}
+
+#renewal_page.catalog_3d .portfolio_sect {padding-top: calc(var(--catalogPd1) * 1.5)}
+#renewal_page.catalog_3d .portfolio_sect .sect_tit_box {padding:0 var(--grid_pd2) }
+#renewal_page.catalog_3d .portfolio_sect .cont_box {display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 1vw; padding: 0 var(--grid_pd1); margin-top: 4vw}
+#renewal_page.catalog_3d .portfolio_sect .cont_box .img {overflow: hidden ;position: relative; padding-top: 100%; border-radius: 0.5vw}
+#renewal_page.catalog_3d .portfolio_sect .cont_box .img * {position: absolute; left: 0; top: 0; object-fit: cover; object-position: center; width: 100%; height: 100%}
+
+
+
+.card_sect {padding: 0 var(--grid_pd2); margin-top: var(--catalogPd1)}
+.card_sect .sect_tit_box {margin-bottom: 5vw}
+/*.card_sect .main-section--5 {margin-bottom: var(--catalogPd1)}*/
+.card_sect .floor-wrap-container {position: relative}
+.card_sect .floor-area {height: 37vw;padding: 4.5vw 4.5vw 0; border-radius: 1vw; margin-bottom: 10vw}
+.card_sect .floor-area .floor-inner {display: flex; justify-content: space-between}
+.card_sect .floor-area--1 {background-color: #4D5E74}
+.card_sect .floor-area--2 {background-color: #4AA4F7}
+.card_sect .floor-area--3 {background-color: #4156E1}
+.card_sect .floor-area--4 {background-color: #00C47C}
+
+.card_sect .floor-area .txt_box {color: #fff}
+.card_sect .floor-area .txt_box .tit {font-size: var(--catalogSectTit); font-weight: 700}
+.card_sect .floor-area .txt_box .txt {font-size:  max(1vw, 24px); margin-top: 2.5vw}
+.card_sect .floor-area .img_box {width: 45%; text-align: center}
+.card_sect .floor-area .img_box img {width: 100%}
+
+.card_sect .floor-area--1 .img_box img {width: 80%}
+.card_sect .floor-area--2 .img_box img {width: 50%}
+.card_sect .floor-area--3 .img_box img {width: 100%}
+.card_sect .floor-area--4 .img_box img {width: 100%}
+
+
+
+
+
+

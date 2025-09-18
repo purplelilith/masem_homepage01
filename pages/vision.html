@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+    // 현재 URL에 /masem/이 포함되면 베이스를 /masem/ 로, 아니면 /
+    (function () {
+        var slug = 'masem';
+        var base = location.pathname.indexOf('/' + slug + '/') > -1 ? '/' + slug + '/' : '/';
+        var el = document.createElement('base');
+        el.setAttribute('href', base);
+        document.head.prepend(el);
+    })();
+    </script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마셈 - 비전 & 핵심가치</title>
+
+
+
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/xeicon@2.3.3/xeicon.min.css">
+    <link rel="preload" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"></noscript>
+    <link href="//fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/hangul-js/hangul.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- AOS CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+
+    <link rel="stylesheet" href="inc/css/reset.css"/>
+    <link rel="stylesheet" href="inc/css/main.css"/>
+    <script src="inc/js/custom_sub.js" defer></script>
+    <script src="inc/js/include.js"></script>
+</head>
+<body class="vision">
+    <header data-include="partials/header.html"></header>
+
+    <div class="sub_visual container_wrap">
+        <h2 class="sub_tit" data-text="우리의 비전"></h2>
+    </div>
+
+    <div class="sub_txt_sect container_wrap">
+        <div class="txt_wrap">
+            <p class="txt"><span style="--mo-txt-idx: 1;">우리가 모인 작은 샘은 원래 마법의 샘은 아니었고,</span></p>
+            <p class="txt"><span style="--mo-txt-idx: 2;">평범하고 작은 숲 속의 옹달샘이었어요.</span></p>
+            
+            <p class="txt space"><span style="--mo-txt-idx: 3;">샘에 모여든 우리는 매일매일 간절한 마음으로</span></p>
+            <p class="txt"><span style="--mo-txt-idx: 4;">마법의 샘이 되길 기도했어요.</span></p>
+            
+            <p class="txt space"><span style="--mo-txt-idx: 5;">어떤 사람은 샘의 깊이로 들어가 근원을 찾아냈고</span></p>
+            <p class="txt"><span style="--mo-txt-idx: 6;">어떤 사람은 샘의 주변을 온갖 희귀한 식물들로 꾸몄고</span></p>
+            <p class="txt"><span style="--mo-txt-idx: 7;">어떤 사람은 나비를 부르는 노래를 불렀답니다. </span></p>
+        </div>
+    </div>
+    <section class="sec_vision section">
+        <div class="tit_wrap">
+            <h3 class="sec_tit" data-aos="fade-up" data-aos-delay="0">VISION</h3>
+            <p data-aos="fade-up" data-aos-delay="300">
+                우리의 작은 바람들이 모여 마법의 주문이 되고, <br>
+                우리의 작은 행동들이 모여 주문이 현실이 되는 마셈.
+            </p>
+        </div>
+    </section>
+    <div class="sec_mission section">
+        <div class="tit_wrap">
+            <h3 class="sec_tit">MISSION</h3>
+            <p>핵심 가치</p>
+        </div>
+        <ul>
+            <li class="mission_box" data-aos="fade-up" >
+                <figure>
+                    <img src="inc/img/mission01.webp" alt="">
+                </figure>
+                <div class="txt_box">
+                    <p class="mission_tit">유연하고, 강한,</p>
+                    <p class="mission_desc">유연하지만 한없이 강함을 지향합니다. </p>
+                </div>
+            </li>
+            <li class="mission_box" data-aos="fade-up" >
+                <figure>
+                    <img src="inc/img/mission02.webp" alt="">
+                </figure>
+                <div class="txt_box">
+                    <p class="mission_tit">따뜻하고 확고한 신뢰</p>
+                    <p class="mission_desc">따뜻하지만 흔들림없는 믿음을 갖길 원합니다.</p>
+                </div>
+            </li>
+            <li class="mission_box" data-aos="fade-up" >
+                <figure>
+                    <img src="inc/img/mission03.webp" alt="">
+                </figure>
+                <div class="txt_box">
+                    <p class="mission_tit">내재화와 능동적 몰입</p>
+                    <p class="mission_desc">우리의 목표는 나의 목표가 되고 누가 시켜서 하는 것이 아닌<br>스스로 즐겁게 몰입합니다. </p>
+                </div>
+            </li>
+            <li class="mission_box" data-aos="fade-up" >
+                <figure>
+                    <img src="inc/img/mission04.webp" alt="">
+                </figure>
+                <div class="txt_box">
+                    <p class="mission_tit">집요한 문제해결과 창의성</p>
+                    <p class="mission_desc">우리는 문제를 퀴즈라고 생각하고 집요하고 창의적으로 풀어냅니다.  </p>
+                </div>
+            </li>
+            <li class="mission_box" data-aos="fade-up" >
+                <figure>
+                    <img src="inc/img/mission05.webp" alt="">
+                </figure>
+                <div class="txt_box">
+                    <p class="mission_tit">도전적 목표와 <br>인터랙티브 커뮤니케이션</p>
+                    <p class="mission_desc">목표는 성공하기 위해 세우는 것이 아니라<br>도전하기 위해 세우며,<br> 인터랙티브하게 소통하며 성공에 대한 방법을 찾아냅니다.</p>
+                </div>
+            </li>
+            <li class="mission_box" data-aos="fade-up" >
+                <figure>
+                    <img src="inc/img/mission06.webp" alt="">
+                </figure>
+                <div class="txt_box">
+                    <p class="mission_tit">진정한 자유 얻기</p>
+                    <p class="mission_desc">진정한 자유는 경제적, 정신적, 신체적 자유이며, <br>그 중 가장 토대가 되는 것은 경제적 자유임을 알고<br> 진정한 자유를 얻고자 합니다.  </p>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <footer>
+        <div class="container_wrap flex">
+            <div class="left">
+                <h3><img src="./inc/img/logo.png" alt=""></h3>
+                <p>마셈</p>
+                <ul class="flex sns">
+                    <li><a href="">유튭</a></li>
+                    <li><a href="">인스타</a></li>
+                    <li><a href="">지도</a></li>
+                </ul>
+            </div>
+            <div class="right">
+                <div class="footer_nav_wrap" data-include="partials/nav.html">
+                </div>
+            </div>
+        </div>
+        <div class="copy container_wrap">
+            <p>2025 copyright Masem reserved</p>
+        </div>
+    </footer>
+    <script src="inc/js/common.js"></script>
+    <script>
+        AOS.init({
+            once: true,      // 한 번만 재생 (원하면 false)
+            duration: 600,   // 각 애니메이션 길이
+            easing: 'ease-out',
+            once: false,   // 다시 올라오면 또 실행
+            mirror: true,  // 스크롤로 지나칠 때 아웃 애니메이션
+            offset: 300
+        });
+    </script>
+
+</body>
+</html>

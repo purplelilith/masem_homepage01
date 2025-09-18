@@ -1,0 +1,146 @@
+@use "./mixin" as mixin;
+
+.section02 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFD0CA;
+    >div {
+        width: 100%;
+        position: relative;
+    }
+    .bg {
+        position: absolute;
+        height: 100%;
+        img {@include mixin.img-set;}
+        &::after{
+            content: "";
+            position: absolute;
+            left: 0; top: 0; right: 0; bottom: 0;   /* 전체 덮되, 아래로 갈수록 투명 */
+            pointer-events: none;                    /* 클릭 방해 X */
+            z-index: 1;
+            background: linear-gradient(
+                to bottom,
+                rgba(156,77,47,0.80) 0%,
+                rgba(156,77,47,0.48) 20%,
+                rgba(156,77,47,0.00) 50%
+            );
+        }
+    }
+    .sec02_title {
+        padding-top: 5%;
+        line-height: 1.4;
+        color: #fff;
+        text-shadow: 0 3px 8px rgba(0,0,0,0.22);
+        p {
+            position: relative;
+            clip-path: inset(100% 0 0 0);
+            will-change: clip-path;
+            transform: translateY(8px);
+            opacity: 0.001;
+        }
+    }
+    .bottom {
+        margin-top: 36px;
+        align-items: flex-start;
+        >div:first-child {
+            flex: 1;
+            padding-left: 24px;
+            p {
+                padding-top: 24px; 
+                color: #fff;         
+                margin-bottom: 16px;       
+            }
+            button {
+                color: #fff;
+                padding: 10px 24px;
+                border-radius: 50px;
+                background-color: var(--blue01);
+            }
+        }
+        .swiper_sec02 { 
+            flex: 1;
+            height: 40%;
+            ul {
+                li {
+                    background-color: rgba(246, 246, 246, 0.85); 
+                    border-radius: 24px;
+                    height: 55vh;
+                    padding: 24px;
+                    transition: background-color 0.5s ease-in-out;
+                    .icon {             
+                        --circle-bg: #fff;        
+
+                        width: 120px; height: 120px;
+                        margin-bottom: 36px;
+                        margin-left: auto;
+                        color: var(--brown01);
+                        .circle {
+                            position: relative;
+                            width: 100%;
+                            height: 100%;
+                            border-radius: 50%;
+                            background: var(--circle-bg);
+                            display: grid;
+                            place-items: center;
+                            overflow: visible; 
+                            svg {
+                                width: 65%;
+                                height: auto;
+                                display: block;
+                                transition: transform 260ms ease, filter 260ms ease;
+                            }
+                        }
+                    }
+                    .tit_box {                        
+                        transition: color 0.3s ease-in-out;
+                        .description {
+                            margin-top: 24px;
+                            text-align: justify;        
+                            word-break: break-all;                    
+                        }
+                        span, .tit_kr {
+                            transition: font-size 0.5s ease-in-out;
+                        }
+                    }
+                    &:hover {
+                        background-color: var(--blue01);
+                        .icon {
+                            color: #fff;
+                            .circle {background-color: var(--blue01);}
+                            svg {
+                                transform: scale(1.25);    
+                            }
+                        }
+                        .tit_box {
+                            color: #fff;
+                            .tit_kr {
+                                font-size: 1.6vw;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .magic_pot_wrap {
+        position: fixed;
+        height: 100vh; width: 100%;
+        left: 0; top: 0;
+        z-index: 9;
+        pointer-events: none;
+        .magic_pot {
+            position: absolute; z-index: 4;
+            width: 10%; height: auto;
+            opacity:0; 
+            left: 32%; top: 41%;
+            /* ▼ 추가/수정: 중심 기준 배치 + 중심 축으로 스케일 */
+            transform: translate(-50%, -50%);
+            transform-origin: 50% 50%;
+            will-change:transform; transform:translateZ(0);
+            pointer-events:none;  
+        }
+    }
+
+}

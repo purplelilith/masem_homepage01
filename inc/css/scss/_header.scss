@@ -1,0 +1,20 @@
+@use "./mixin" as mixin;
+/* 메인 헤더 */
+header {
+    position: fixed;
+    z-index: 10;
+    h2 {
+        height: 100%; padding: 1.6rem 2.4rem; 
+        a {
+            display: inline-block;
+            height: 100%; 
+            display: inline-flex; align-items: center;
+            position: relative;
+            img { 
+                @include mixin.img-set;
+                object-fit: contain;
+                max-height: 64px;
+            }
+        }
+    }
+}
